@@ -1,0 +1,7 @@
+node_modules/
+.env
+dist/
+build/
+assessment/cypress/screenshots/
+assessment/cypress/videos/
+assessment/package-lock.json
